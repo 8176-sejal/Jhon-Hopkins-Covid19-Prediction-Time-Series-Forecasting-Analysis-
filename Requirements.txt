@@ -1,0 +1,17 @@
+# Core libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+
+# Time Series
+statsmodels
+
+# Utility
+tqdm
